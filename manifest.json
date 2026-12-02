@@ -1,16 +1,17 @@
 {
   "name": "مدرسة إسراء - السنة الثانية ابتدائي",
-  "short_name": "IsraaDoros",
-  "start_url": "./index.html",
+  "short_name": "IsraaExamen",
+  "start_url": "/IsraaExamen/index.html",
+  "scope": "/IsraaExamen/",
   "display": "standalone",
   "background_color": "#fef08a",
   "theme_color": "#be185d",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='42' fill='%23fdf2f8' stroke='%23db2777' stroke-width='8'/%3E%3Ccircle cx='52' cy='62' r='22' fill='%23451a03'/%3E%3Ccircle cx='148' cy='62' r='22' fill='%23451a03'/%3E%3Ccircle cx='64' cy='46' r='9' fill='%23ec4899'/%3E%3Ccircle cx='136' cy='46' r='9' fill='%23ec4899'/%3E%3Ccircle cx='100' cy='68' r='36' fill='%23fed7aa' stroke='%231e293b' stroke-width='3'/%3E%3Cpath d='M65 58 Q100 26 135 58' fill='%23451a03'/%3E%3Ccircle cx='87' cy='66' r='5' fill='%231e293b'/%3E%3Ccircle cx='113' cy='66' r='5' fill='%231e293b'/%3E%3Ccircle cx='89' cy='64' r='2' fill='white'/%3E%3Ccircle cx='115' cy='64' r='2' fill='white'/%3E%3Cpath d='M90 80 Q100 92 110 80' fill='none' stroke='%23be185d' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M68 104 L132 104 L142 152 L58 152 Z' fill='%231e3a8a'/%3E%3Crect x='66' y='96' width='68' height='76' rx='14' fill='%23f472b6' stroke='white' stroke-width='5'/%3E%3Ctext x='100' y='152' font-family='Arial, sans-serif' font-size='54' font-weight='900' text-anchor='middle' fill='white'%3EE%3C/text%3E%3C/svg%3E",
+      "src": "./icon.png",
       "sizes": "512x512",
-      "type": "image/svg+xml"
+      "type": "image/jpeg"
     }
   ]
 }
