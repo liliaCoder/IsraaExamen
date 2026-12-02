@@ -1,0 +1,60 @@
+<svg xmlns="http://w3.org" width="320" height="320" viewBox="0 0 320 320">
+  <!-- خلفية صفراء دافئة ومشرقة -->
+  <rect width="320" height="320" fill="#fef08a"/>
+
+  <!-- وردة وردية كبيرة -->
+  <g transform="translate(65, 70)">
+    <circle cx="0" cy="-16" r="11" fill="#ec4899"/>
+    <circle cx="15" cy="-5" r="11" fill="#ec4899"/>
+    <circle cx="10" cy="13" r="11" fill="#ec4899"/>
+    <circle cx="-10" cy="13" r="11" fill="#ec4899"/>
+    <circle cx="-15" cy="-5" r="11" fill="#ec4899"/>
+    <circle cx="0" cy="0" r="9" fill="#facc15"/>
+  </g>
+
+  <!-- وردة برتقالية متوسطة -->
+  <g transform="translate(230, 85) scale(0.8)">
+    <circle cx="0" cy="-16" r="11" fill="#f97316"/>
+    <circle cx="15" cy="-5" r="11" fill="#f97316"/>
+    <circle cx="10" cy="13" r="11" fill="#f97316"/>
+    <circle cx="-10" cy="13" r="11" fill="#f97316"/>
+    <circle cx="-15" cy="-5" r="11" fill="#f97316"/>
+    <circle cx="0" cy="0" r="9" fill="#ffffff"/>
+  </g>
+
+  <!-- وردة بنفسجية كبيرة -->
+  <g transform="translate(155, 175) scale(1.05)">
+    <circle cx="0" cy="-16" r="11" fill="#8b5cf6"/>
+    <circle cx="15" cy="-5" r="11" fill="#8b5cf6"/>
+    <circle cx="10" cy="13" r="11" fill="#8b5cf6"/>
+    <circle cx="-10" cy="13" r="11" fill="#8b5cf6"/>
+    <circle cx="-15" cy="-5" r="11" fill="#8b5cf6"/>
+    <circle cx="0" cy="0" r="9" fill="#fde047"/>
+  </g>
+
+  <!-- وردة وردية صغيرة -->
+  <g transform="translate(75, 255) scale(0.75)">
+    <circle cx="0" cy="-16" r="11" fill="#f43f5e"/>
+    <circle cx="15" cy="-5" r="11" fill="#f43f5e"/>
+    <circle cx="10" cy="13" r="11" fill="#f43f5e"/>
+    <circle cx="-10" cy="13" r="11" fill="#f43f5e"/>
+    <circle cx="-15" cy="-5" r="11" fill="#f43f5e"/>
+    <circle cx="0" cy="0" r="9" fill="#fef08a"/>
+  </g>
+
+  <!-- وردة برتقالية كبيرة أسفل اليمين -->
+  <g transform="translate(255, 245) scale(0.95)">
+    <circle cx="0" cy="-16" r="11" fill="#ea580c"/>
+    <circle cx="15" cy="-5" r="11" fill="#ea580c"/>
+    <circle cx="10" cy="13" r="11" fill="#ea580c"/>
+    <circle cx="-10" cy="13" r="11" fill="#ea580c"/>
+    <circle cx="-15" cy="-5" r="11" fill="#ea580c"/>
+    <circle cx="0" cy="0" r="9" fill="#ffffff"/>
+  </g>
+
+  <!-- نجمات صغيرة متناثرة بين الورود -->
+  <polygon points="150,40 153,48 162,48 155,53 158,61 150,56 142,61 145,53 138,48 147,48" fill="#10b981"/>
+  <polygon points="45,165 48,173 57,173 50,178 53,186 45,181 37,186 40,178 33,173 42,173" fill="#ec4899"/>
+  <polygon points="275,160 278,168 287,168 280,173 283,181 275,176 267,181 270,173 263,168 272,168" fill="#7c3aed"/>
+  <polygon points="165,285 168,293 177,293 170,298 173,306 165,301 157,306 160,298 153,293 162,293" fill="#059669"/>
+</svg>
